@@ -1,6 +1,8 @@
 <!DOCTYPE html>
 <html>
 <head>
+ <link rel="manifest" href="manifest.json">
+ <meta name="theme-color" content="#000000">
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Calculator Final</title>
@@ -62,6 +64,11 @@ function calc(){
   if(typeof res==='number'){res=parseFloat(Number(res).toFixed(10));}
   d.value=res;
  }catch(err){d.value='Error'}
+}
+</script>
+ <script>
+if ('serviceWorker' in navigator) {
+  navigator.register('sw.js');
 }
 </script>
 </body>
